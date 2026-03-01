@@ -1,0 +1,67 @@
+Domain : LAZARUS
+SysKey : c0829eef3bb18d9e82017e57d7497899
+Local SID : S-1-5-21-273068475-3011016540-2468407257
+
+SAMKey : c368c3c6be358b07221148046d8f5bb0
+
+RID  : 000001f4 (500)
+User : Administrator
+  Hash NTLM: a92410c0326f04b750187b2731d6127a
+
+RID  : 000001f5 (501)
+User : Guest
+
+RID  : 000001f7 (503)
+User : DefaultAccount
+
+RID  : 000001f8 (504)
+User : WDAGUtilityAccount
+  Hash NTLM: 57733c1e2086c6b498cecd396151a9a4
+
+RID  : 000003e8 (1000)
+User : printer
+  Hash NTLM: d7d533e99b92d3670a5df918acfd6eca
+
+RID  : 000003e9 (1001)
+User : mr_babbage
+  Hash NTLM: 05dd8d78838e82317c7826741772a5a1-antireligion
+
+RID  : 000003ea (1002)
+User : lord_nikon
+  Hash NTLM: 1f4eed7f2a7b0e79749bfe7f4635bceb - keratomalacia
+
+RID  : 000003eb (1003)
+User : kate_libby
+  Hash NTLM: 3047fe31de68aa5bb5602efc4cd12f65 - occupational
+
+RID  : 000003ec (1004)
+User : crash_override
+  Hash NTLM: 09b6469d698bcb3c73b235c094e4fefe-unregistered
+
+RID  : 000003ed (1005)
+User : goldstein
+  Hash NTLM: 76a76cb82f377994d0a97158cf0a0c1f - caricaturist
+
+RID  : 000003ee (1006)
+User : razor
+  Hash NTLM: 0cfcd1da7a6c665335520a12c1fefd1f-poikilotherm
+
+RID  : 000003ef (1007)
+User : phantom_phreak
+  Hash NTLM: 6a6f04e942491963c170703ffb009ee5 - divertisement
+
+RID  : 000003f0 (1008)
+User : the_plague
+  Hash NTLM: cdfe9c9d2149bd1db2e06bd53031b3f2 - personification
+
+RID  : 000003f1 (1009)
+User : blade
+  Hash NTLM: 330466f34f890c6e7aaa9eeed579588d - superfantastic
+
+RID  : 000003f2 (1010)
+User : joey
+  Hash NTLM: e5ff75c76206cbd4a6e74d2a5e00ae7f -undercurrent
+
+RID  : 000003f4 (1012)
+User : root
+  Hash NTLM: 329153f560eb329c0e1deea55e88a1e9 - root
